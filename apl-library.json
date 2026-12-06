@@ -1,0 +1,20 @@
+{
+  "name": "audiolab",
+  "package": "audiolab",
+  "version": "1.0.0",
+  "title": "مكتبة audiolab — مكتبة audiolab للغة APL للغة APL",
+  "description": "مكتبة audiolab للغة APL. كلمات عربية للغة APL تلف حزمة audiolab.",
+  "entry": "audiolab_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "audiolab"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "audiolab"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-audiolab"
+}
