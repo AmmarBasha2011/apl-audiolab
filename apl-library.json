@@ -3,7 +3,7 @@
  "package": "audiolab",
  "version": "1.0.0",
  "title": "مكتبة audiolab للغة APL",
- "description": "مكتبة audiolab للغة APL. كلمات عربية للغة APL تلف حزمة audiolab.",
+ "description": "بث الصوت ومعالجته لمصفوفات NumPy بأسماء عربية: سلاسل المرشحات، وصيغ العينات.",
  "entry": "audiolab_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
